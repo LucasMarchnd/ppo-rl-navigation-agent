@@ -1,0 +1,5 @@
+gymnasium>=1.0
+numpy>=1.26
+tensorboard>=2.15
+torch>=2.2
+tyro>=0.8
